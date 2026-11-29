@@ -1,3 +1,5 @@
+> **Histórico:** documento archivado, puede estar desactualizado. Ver el README y el código actual como fuente de verdad.
+
 # CLAUDE.md - Personal Finance Frontend
 
 Este archivo proporciona contexto completo a Claude Code para trabajar en el frontend de la aplicación de finanzas personales.

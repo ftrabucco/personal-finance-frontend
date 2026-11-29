@@ -189,7 +189,7 @@ Endpoints principales:
 - [x] ~~Implementar compras en cuotas~~
 - [x] ~~Agregar gráficos y reportes~~
 - [ ] Implementar filtros avanzados
-- [ ] Agregar tests E2E
+- [x] Tests E2E con Playwright (ver `e2e/`)
 - [ ] Internacionalización (i18n)
 
 ## 📄 Licencia
