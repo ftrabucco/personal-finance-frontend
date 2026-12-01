@@ -1,3 +1,5 @@
+> **Histórico:** documento archivado, puede estar desactualizado. Ver el README y el código actual como fuente de verdad.
+
 # 🔄 Actualizaciones Pendientes Multi-Moneda
 
 ## ✅ Completado
